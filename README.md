@@ -1,5 +1,7 @@
 # tab-freeze
-❄️ **TabFreeze – Smart Tab & Performance Manager**
+REQUIRED --take the TabFreeze_2.1 out of the tab-freeze-main for it to work--
+
+❄️ TabFreeze – Smart Tab & Performance Manager
 
 Keep your browser running smoothly with TabFreeze!
 
